@@ -148,10 +148,10 @@ print("18" + "2")  # 182 —— 文字加文字:拼接!
 > **特性**:任何数据都能用 `type()` 查类型;**`"18"` 和 `18` 是两个世界的东西,引号就是分界线**。
 
 ```python
-type("小明")    # <class 'str'>
-type(18)        # <class 'int'>
-type(1.75)      # <class 'float'>
-type(True)      # <class 'bool'>
+print(type("小明"))    # <class 'str'>
+print(type(18))        # <class 'int'>
+print(type(1.75))      # <class 'float'>
+print(type(True))      # <class 'bool'>
 ```
 
 ### 现场演示三大新手错误(重点!)
