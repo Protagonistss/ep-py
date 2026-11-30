@@ -25,7 +25,7 @@ uv run python exercises/03_containers/todo_list.py  # 第 3 课项目还能跑�
 
 ---
 
-## 环节 ①:读懂一个月前的自己——先体检,再动手(20 min)
+## 环节 ①:读懂一个月前的自己——先体检,再动手(15 min)
 
 ### 从一个麻烦说起
 
