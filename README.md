@@ -107,7 +107,7 @@ pip install -e ".[dev]"   # 或手动安装 pytest
 | 🎩 Lv.8 | 给旧项目装上新能力 | 迭代器 · 生成器 · 装饰器 |
 | 🚀 Lv.9 | 把待办清单变成正式项目 | pytest · 类型注解 · 打包 |
 
-> 📍 **当前进度**:Lv.1 ~ Lv.3 已发布,从 [第 1 课](lessons/01_hello_python.md) 开始吧!完整课时规划见 [教学大纲](lessons/00_syllabus.md)。
+> 📍 **当前进度**:Lv.1 ~ Lv.4 已发布,从 [第 1 课](lessons/01_hello_python.md) 开始吧!完整课时规划见 [教学大纲](lessons/00_syllabus.md)。
 
 ## 📚 课程目录
 
@@ -118,7 +118,7 @@ pip install -e ".[dev]"   # 或手动安装 pytest
 | 1 | 🥚 你好,Python!——自我介绍生成器 | ✅ 已发布 | [lessons/01_hello_python.md](lessons/01_hello_python.md) | `exercises/01_basics/` |
 | 2 | 🐣 猜数字游戏——if / for / while | ✅ 已发布 | [lessons/02_guess_number.md](lessons/02_guess_number.md) | `exercises/02_flow/` |
 | 3 | 🐥 命令行待办清单——列表 · 字典 | ✅ 已发布 | [lessons/03_todo_list.md](lessons/03_todo_list.md) | `exercises/03_containers/` |
-| 4 | 🐤 单词测验闯关——函数 | ⏳ 计划中 | - | - |
+| 4 | 🐤 单词测验闯关——函数 | ✅ 已发布 | [lessons/04_word_quiz.md](lessons/04_word_quiz.md) | `exercises/04_functions/` |
 | 5 | 🛠 阶段实战营——用函数重构旧项目 | ⏳ 计划中 | - | - |
 | 6 | 🐱 宠物养成(上)——类与实例 | ⏳ 计划中 | - | - |
 | 7 | 🐱 宠物养成(下)——继承 | ⏳ 计划中 | - | - |
