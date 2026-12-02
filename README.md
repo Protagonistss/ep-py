@@ -11,13 +11,13 @@
 ![pytest](https://img.shields.io/badge/test-pytest-0A9EDC?logo=pytest&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-[快速开始](#-快速开始) · [环境准备](#-环境准备) · [学习路线](#-学习路线) · [课程目录](#-课程目录) · [零基础指南](init_env.md)
+[快速开始](#-快速开始) · [环境准备](#-环境准备) · [学习路线](#-学习路线) · [课程目录](#-课程目录) · [Git 入门](git_intro.md) · [环境搭建](init_env.md)
 
 </div>
 
 ---
 
-> 🚀 **完全零基础?** 请先阅读 **[init_env.md](init_env.md)** —— Git 安装配置、拉取仓库、SSH/HTTPS 鉴权、环境搭建,一站式搞定,15~30 分钟。
+> 🚀 **完全零基础?** 先读 **[git_intro.md](git_intro.md)**(Git 是什么、常用操作),再按 **[init_env.md](init_env.md)** 安装配置、拉取仓库、搭好环境,约 15~30 分钟。
 
 ## 🚀 快速开始
 
@@ -148,6 +148,7 @@ git push
 ```
 .
 ├── README.md           # 本文件
+├── git_intro.md        # Git 认知入门(是什么 · 常用操作)
 ├── init_env.md         # 零基础环境搭建指南
 ├── LICENSE             # MIT 协议
 ├── main.py             # 第一个程序

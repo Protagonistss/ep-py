@@ -15,7 +15,8 @@ lessons/00_syllabus.md   教学大纲(唯一规划真源)
 lessons/NN_slug.md       每课讲义(NN = 01~12)
 exercises/NN_topic/      每课练习:1 个课堂项目模板 + ≥3 个 homework_*.py
 main.py                  第 1 课演示入口
-init_env.md              环境搭建教程(Git/uv/SSH)
+git_intro.md             Git 认知入门(是什么 · 为什么 · 常用操作白话)
+init_env.md              环境搭建教程(安装 Git/uv/SSH · 克隆 · 日常命令速查)
 ```
 
 ## 黄金规则

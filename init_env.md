@@ -2,11 +2,13 @@
 
 面向第一次接触 Git 和 Python 的同学,从零开始把环境搭好。全部完成约 15~30 分钟。
 
+> 📘 **还不清楚 Git 是什么?** 先读 **[git_intro.md](git_intro.md)**(是什么 · 为什么需要 · 常用操作白话),再回来按本节安装。
+
 > 需要安装的只有两个东西:
 >
 > | 软件 | 用途 |
 > | ---- | ---- |
-> | Git | 版本管理,负责拉取和提交代码 |
+> | Git | 给你的代码拍"带时间轴的存档",并能和网上的仓库同步 |
 > | uv | 管理 Python 版本和依赖 |
 
 ---
@@ -150,11 +152,7 @@ git clone https://github.com/Protagonistss/ep-py.git
 cd ep-py
 ```
 
-> 📌 `git clone` 只需要做一次。以后获取最新代码用:
->
-> ```bash
-> git pull
-> ```
+> 📌 `git clone` 只需要做一次。以后获取最新代码用 `git pull`。`clone` / `pull` 的区别见 [git_intro.md](git_intro.md)。
 
 ---
 
@@ -219,22 +217,15 @@ default = true
 
 ## 6. 日常流程:改代码 → 提交 → 推送
 
+命令含义与口诀见 **[git_intro.md 第 4 节](git_intro.md#4-常用操作白话版)**。这里只留速查:
+
 ```bash
-# 1. 开始前先拉最新代码
-git pull
-
-# 2. 修改/新增文件后,看看改了什么
-git status        # 哪些文件变了
-git diff          # 具体改了哪些内容
-
-# 3. 把改动加入暂存区(可用文件名,或 . 表示全部)
-git add 文件名
-
-# 4. 提交到本地仓库,-m 后面写这次改了什么
-git commit -m "完成 01_basics 练习"
-
-# 5. 推送到 GitHub
-git push
+git pull                          # 开始前先拉最新
+git status                        # 哪些文件变了
+git diff                          # 具体改了哪些内容
+git add 文件名                     # 勾选要存档的文件(. 表示全部)
+git commit -m "完成 01_basics 练习"  # 本地存档
+git push                          # 推到 GitHub
 ```
 
 ---
